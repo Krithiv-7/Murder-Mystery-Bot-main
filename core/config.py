@@ -20,8 +20,8 @@ roles = {
 }
 
 # Server links
-mainServerInvite = "https://discord.gg/kriti"
-shortMainServerInvite = "discord.gg/kriti"
+mainServerInvite = "https://discord.gg/kelestia"
+shortMainServerInvite = "discord.gg/kelestia"
 
 # Common embeds
 noPermissionEmbed = discord.Embed(

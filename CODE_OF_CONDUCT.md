@@ -20,7 +20,7 @@ Examples of unacceptable behavior:
 Project maintainers are responsible for clarifying and enforcing our standards of acceptable behavior and will take appropriate and fair corrective action in response to any behavior they deem inappropriate, threatening, offensive, or harmful.
 
 ## Enforcement
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the maintainers. You can contact us by opening an issue or via our support server: https://discord.gg/kriti.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the maintainers. You can contact us by opening an issue or via our support server: https://discord.gg/kelestia.
 
 All complaints will be reviewed and investigated promptly and fairly.
 

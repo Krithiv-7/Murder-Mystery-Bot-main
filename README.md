@@ -5,11 +5,11 @@ Invite the bot to your server: https://discord.com/oauth2/authorize?client_id=14
 
 Top.gg Listing: https://top.gg/bot/1452886075621249024
 
-Join our support server: https://discord.gg/kriti
+Join our support server: https://discord.gg/kelestia
 GitHub repository: https://github.com/Krithiv-7/Murder-Mystery-Bot-main
 
 # Running the bot yourself
-If you need help, join our Discord server: https://discord.gg/kriti
+If you need help, join our Discord server: https://discord.gg/kelestia
 
 ## Support & Maintenance
 - Actively maintained: Issues and improvements are addressed regularly.
