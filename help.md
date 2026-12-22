@@ -57,6 +57,6 @@ Nighttime does not follow a fixed order; actions happen based on what players do
 - Server Settings Reference: [help-settings.md](help-settings.md)
 
 ## Support & Links
-- Discord server: https://discord.gg/kriti
+- Discord server: https://discord.gg/kelestia
 - GitHub: https://github.com/Krithiv-7/Murder-Mystery-Bot-main
 - Policies: [Terms of Service](tos.md), [Privacy Policy](pp.md), [Code of Conduct](CODE_OF_CONDUCT.md)
